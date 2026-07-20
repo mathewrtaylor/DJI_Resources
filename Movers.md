@@ -4,4 +4,15 @@
 
 Repositories with the highest star gain over the last 30 days.
 
-_No star velocity data yet (run after at least 2 refresh cycles)._
+| Rank | Repository | Star Gain | Total Stars |
+|------|-----------|-----------|-------------|
+| 1 | [DroneBridge](https://github.com/DroneBridge/DroneBridge) | 0 ★ | 937 |
+| 2 | [dji-firmware-tools](https://github.com/o-gs/dji-firmware-tools) | 0 ★ | 2,144 |
+| 3 | [dji_protocol](https://github.com/samuelsadok/dji_protocol) | 0 ★ | 70 |
+| 4 | [zero-service](https://github.com/maomao94/zero-service) | 0 ★ | 13 |
+| 5 | [dji_web_app](https://github.com/corybantes/dji_web_app) | 0 ★ | 0 |
+| 6 | [aircast](https://github.com/getrismine/aircast) | 0 ★ | 0 |
+| 7 | [flight_planner](https://github.com/cojow/flight_planner) | 0 ★ | 0 |
+| 8 | [telemetry-frame-mapper](https://github.com/BrandonRobare/telemetry-frame-mapper) | 0 ★ | 1 |
+| 9 | [flightmapper](https://github.com/mschneider2185/flightmapper) | 0 ★ | 0 |
+| 10 | [dji-rc-linux](https://github.com/kisom/dji-rc-linux) | 0 ★ | 0 |
