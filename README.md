@@ -18,6 +18,9 @@ A curated collection of DJI drone tools and resources — firmware, mods/unlocks
 | [Spare Parts & Repair](./Spare_Parts.md) | Repair guides, teardown/schematic resources, parts sourcing |
 | [Community Hubs](./Community_Hubs.md) | Forums, subreddits, Discords, curated link lists |
 | [Recommended Reading](./Recommended_Reading.md) | Guides, teardown articles, tutorials, books |
+| [Images](./Image_Related.md) | Image / Video related |
+| [Tools](./Tools.md) | Other Tools |
+
 
 ### Maintenance
 
