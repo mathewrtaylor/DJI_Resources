@@ -1,15 +1,30 @@
-<!-- Reviewed on 2026-08-01 -->
+<!-- Reviewed on 2026-08-22 -->
 
 ## Image / Video Tools
 
 ### AI
 
-- **[dji-camera-export](https://github.com/CuOY/dji-camera-export)** - No description provided.
-  - Created by [CuOY](https://github.com/CuOY) on 2026-07-08
-  - Last updated on 2026-07-08. (Stars: 0)
 - **[video-toolkit](https://github.com/tao-hpu/video-toolkit)** - Agent Skill: careful ffmpeg operator — lossless trim/rotate/rewrap, DJI timecode traps, transcode/compress/frames/audio/concat
   - Created by [tao-hpu](https://github.com/tao-hpu) on 2026-07-07
   - Last updated on 2026-07-07. (Stars: 0)
+
+### Geo
+
+- **[DJI-SRT2GeoParser](https://github.com/Tiflier/DJI-SRT2GeoParser)** - DJI无人机视频截帧&SRT经纬度解析工具，本工具可以对DJI无人机拍摄的视频抽帧，并根据字幕文件提取对应帧的经纬度高度位置信息，用于在倾斜摄影建模软件中辅助定位相机位置。
+  - Created by [Tiflier](https://github.com/Tiflier) on 2026-08-05
+  - Last updated on 2026-08-18. (Stars: 0)
+
+### Thermal
+
+- **[DJI-thermal-RJPEG-converter](https://github.com/jamal8340/DJI-thermal-RJPEG-converter)** - No description provided.
+  - Created by [jamal8340](https://github.com/jamal8340) on 2026-08-15
+  - Last updated on 2026-08-20. (Stars: 0)
+
+### Video
+
+- **[dji-flight-trajectory-allen](https://github.com/Allen-1002/dji-flight-trajectory-allen)** - DJI flight trajectory replay with synchronized original video and mobile UI
+  - Created by [Allen-1002](https://github.com/Allen-1002) on 2026-07-29
+  - Last updated on 2026-07-29. (Stars: 0)
 
 ### Windows
 
